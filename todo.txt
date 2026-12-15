@@ -1,0 +1,5 @@
+Future updates:
+ better pdf generation
+ comprehensive readme
+
+
